@@ -73,3 +73,6 @@ Qualitative comparisons show that Tex-Zero preserves finer appearance details an
       url={https://arxiv.org/abs/2609.34621}, 
 }
 ```
+
+## Connection
+If you have any questions about this work, feel free to send an email to Jiangshan Wang (1155281975@link.cuhk.edu.hk).
