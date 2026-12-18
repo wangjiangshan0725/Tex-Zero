@@ -1,7 +1,7 @@
 <div align="center">
 
 
-# Does Native 3D Texture Generation Necessarily Require 3D Assets for Training?
+# [ICLR 2027] Does Native 3D Texture Generation Necessarily Require 3D Assets for Training?
 
 <a href="https://scholar.google.com/citations?user=HoKoCv0AAAAJ">Jiangshan Wang</a><sup>1,2</sup> &nbsp;&nbsp; <a href="https://zeqiang-lai.github.io/">Zeqiang Lai</a><sup>1,2†</sup> &nbsp;&nbsp; <a href="https://www.jiayiguo.net/">Jiayi Guo</a><sup>3</sup> &nbsp;&nbsp; Xin Yang<sup>2</sup> &nbsp;&nbsp; Xin Huang<sup>2</sup>  
 <a href="https://jrchennnn.github.io/">Jiarui Chen</a><sup>2,4,5</sup> &nbsp;&nbsp; <a href="https://scholar.google.com/citations?user=Qu-j8d8AAAAJ">Ziheng Ouyang</a><sup>2,6</sup> &nbsp;&nbsp; Chunchao Guo<sup>2\*</sup> &nbsp;&nbsp; <a href="https://xyue.io/">Xiangyu Yue</a><sup>1\*</sup>
